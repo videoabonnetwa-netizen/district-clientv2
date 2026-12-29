@@ -30,7 +30,8 @@ public class ModsScreen extends TileScreen {
 			minecraft.options.toggleSprint().set(!minecraft.options.toggleSprint().get());
 			minecraft.options.save();
 		});
-		toggle(l, y + 104, 308, "FPS Boost", () -> Config.data.beforeBoost != null, FpsBoost::toggle);
+		toggle(l, y + 104, 150, "FPS Boost", () -> Config.data.beforeBoost != null, FpsBoost::toggle);
+		tile(r, y + 104, 150, "PvP Settings", () -> minecraft.gui.setScreen(new PvpScreen(this)));
 		tile(l, y + 130, 150, "Move HUD", () -> minecraft.gui.setScreen(new HudEditScreen(this)));
 		tile(r, y + 130, 150, "Done", this::onClose);
 	}

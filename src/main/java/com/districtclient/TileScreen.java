@@ -10,13 +10,13 @@ import net.minecraft.network.chat.Component;
 
 /** Base class for our flat-style menus. */
 public abstract class TileScreen extends Screen {
-	private record Tile(int x, int y, int w, String label, BooleanSupplier on, Runnable action) {
+	protected record Tile(int x, int y, int w, String label, BooleanSupplier on, Runnable action) {
 		boolean has(double mx, double my) {
 			return mx >= x && mx < x + w && my >= y && my < y + 22;
 		}
 	}
 
-	private final List<Tile> tiles = new ArrayList<>();
+	protected final List<Tile> tiles = new ArrayList<>();
 
 	protected TileScreen(String title) {
 		super(Component.literal(title));
