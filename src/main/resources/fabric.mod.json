@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "district-client",
+  "version": "${version}",
+  "name": "District Client",
+  "description": "PvP quality-of-life client: HUD, menus and FPS boost. No cheats.",
+  "authors": [
+    "District"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/district-client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.districtclient.DistrictClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
